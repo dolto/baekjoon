@@ -31,6 +31,10 @@ name = "baekjoon_10039"
 version = "0.1.0"
 
 [[package]]
+name = "baekjoon_1005"
+version = "0.1.0"
+
+[[package]]
 name = "baekjoon_1008"
 version = "0.1.0"
 
